@@ -6,6 +6,31 @@ const list = document.querySelector('#videoList');
 const message = document.querySelector('#listMessage');
 const content = document.querySelector('#catalogContent');
 
+const ratingLabels = { all: '전체', 12: '12세', 15: '15세', adult: '청불' };
+const ratingCategories = [
+  ['sexual', '선정성'],
+  ['violence', '폭력성'],
+  ['fear', '공포']
+];
+
+function createContentRatings(ratings) {
+  const badges = document.createElement('div');
+  badges.className = 'video-rating-badges';
+  badges.setAttribute('role', 'group');
+  badges.setAttribute('aria-label', '원작 항목별 등급');
+
+  for (const [key, label] of ratingCategories) {
+    const level = ratings[key];
+    if (!Object.hasOwn(ratingLabels, level)) continue;
+    const badge = document.createElement('span');
+    badge.className = 'video-rating-badge';
+    badge.dataset.rating = level;
+    badge.textContent = `${label} ${ratingLabels[level]}`;
+    badges.append(badge);
+  }
+  return badges;
+}
+
 function createVideoCard(video) {
   const card = document.createElement('a');
   card.className = 'video-card';
@@ -31,12 +56,24 @@ function createVideoCard(video) {
   image.append(tag, play);
   const title = document.createElement('h3');
   title.textContent = video.title;
+  const heading = document.createElement('div');
+  heading.className = 'video-card-heading';
+  heading.append(title);
+  if (video.contentRatings) {
+    heading.append(createContentRatings(video.contentRatings));
+    if (video.contentRatings.basis) {
+      const basis = document.createElement('small');
+      basis.className = 'video-rating-basis';
+      basis.textContent = video.contentRatings.basis;
+      heading.append(basis);
+    }
+  }
   const description = document.createElement('p');
   description.textContent = video.description || '영상을 선택해 필터와 함께 감상하세요.';
   const action = document.createElement('span');
   action.className = 'video-action';
   action.textContent = '영상 보러 가기 →';
-  card.append(image, title, description, action);
+  card.append(image, heading, description, action);
   return card;
 }
 
