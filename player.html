@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="영상별로 등록된 구간에 블러·음소거·스킵 필터를 적용해 감상하세요.">
+  <title>영상 재생 — 무비가드</title>
+  <link rel="stylesheet" href="src/css/player.css?v=filter-settings-20261207-1">
+</head>
+<body>
+  <main>
+    <nav class="player-nav" aria-label="페이지 이동">
+      <a class="brand" href="index.html"><span aria-hidden="true">✓</span> 무비가드</a>
+      <div class="player-nav-actions">
+        <a id="backToList" href="index.html#popular">← 테마 선택</a>
+        <button id="filterSettingsToggle" class="settings-toggle" type="button" aria-haspopup="dialog" aria-controls="filterSettings" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 3-.6 2.2-2 .9-2-.6-2.5 4.3L4 11.4v2.2l-1.6 1.6L4.9 19l2-.6 2 .9.6 2.2h5l.6-2.2 2-.9 2 .6 2.5-3.8-1.6-1.6v-2.2l1.6-1.6L19.1 5.5l-2 .6-2-.9-.6-2.2Z"/><circle cx="12" cy="12.2" r="3.1"/></svg>
+          <span>설정</span>
+        </button>
+      </div>
+    </nav>
+    <header>
+      <div><p id="themeLabel">MOVIEGUARD · FILTER PLAYER</p><h1 id="videoTitle">영상을 준비하고 있어요</h1><p class="video-description" id="videoDescription"></p></div>
+      <div class="state"><i aria-hidden="true"></i><span id="stateText">불러오는 중</span></div>
+    </header>
+    <p class="page-message" id="pageMessage" role="alert" hidden></p>
+    <section class="player" id="player" aria-label="영상 플레이어">
+      <div class="video-surface">
+        <video id="video" controls playsinline preload="metadata" aria-label="선택한 영상" aria-describedby="keyboardHint"></video>
+        <p class="player-placeholder" id="playerPlaceholder">영상을 불러오는 중이에요.</p>
+        <p id="summaryCaption" class="summary-caption" aria-live="polite" hidden></p>
+        <div id="badge" hidden></div>
+        <div id="skipSummary" class="skip-summary" role="status" aria-live="polite" hidden>
+          <div class="skip-summary-card"><p class="skip-summary-kicker">건너뛸 장면 요약</p><p id="skipSummaryText"></p><p id="skipSummaryHint" class="skip-summary-hint"></p></div>
+        </div>
+      </div>
+      <div class="media-controls" id="mediaControls" hidden>
+        <button id="playToggle" type="button" disabled aria-label="영상 재생">▶ 재생</button>
+        <span class="playback-time"><span id="currentTime">00:00</span> / <span id="duration">00:00</span></span>
+        <input id="seek" type="range" min="0" max="0" step="0.1" value="0" aria-label="영상 재생 위치" aria-keyshortcuts="ArrowLeft ArrowRight" aria-describedby="keyboardHint" disabled>
+        <button id="muteToggle" type="button" aria-label="소리 끄기">소리 끄기</button>
+        <button id="fullscreenToggle" type="button" aria-label="전체 화면">⛶</button>
+      </div>
+    </section>
+    <p class="control-hint" id="keyboardHint">키보드 ← / →로 5초씩 이동할 수 있어요.</p>
+    <section class="timeline" aria-labelledby="segmentsTitle">
+      <div class="timeline-heading"><div><p class="section-kicker">PROTECTED MOMENTS</p><h2 id="segmentsTitle">이 영상의 필터 구간 <span id="segmentCount">0개</span></h2></div><button id="jump" type="button" disabled>첫 구간 체험하기 →</button></div>
+      <p class="timeline-note">선택한 필터가 아래 모든 구간에 적용돼요. 음소거 중에도 소리 버튼으로 직접 해제할 수 있어요.</p>
+      <div class="segment-track" id="segmentTrack" aria-hidden="true"></div>
+      <p class="empty-segments" id="emptySegments">필터 구간을 확인하고 있어요.</p>
+      <ol class="segment-list" id="segmentList"></ol>
+    </section>
+    <section class="review-invite" aria-labelledby="reviewInviteTitle">
+      <div><p class="section-kicker">SHARE YOUR EXPERIENCE</p><h2 id="reviewInviteTitle">필터링은 어떠셨나요?</h2><p>구간과 요약에 대한 후기를 이 브라우저에 남겨 보세요.</p></div>
+      <a id="reviewLink" href="review.html">필터링 후기 작성하기</a>
+    </section>
+    <p class="player-footnote" id="demoNote" hidden>현재 영상과 표시된 구간은 필터 기능을 확인하기 위한 체험용이에요.</p>
+    <noscript><p>영상과 필터를 사용하려면 브라우저의 JavaScript를 켜 주세요.</p></noscript>
+  </main>
+  <dialog id="filterSettings" class="filter-settings" aria-labelledby="filterSettingsTitle" aria-describedby="filterSettingsDescription">
+    <div class="filter-settings-header">
+      <div><p class="section-kicker">YOUR COMFORT, YOUR CHOICE</p><h2 id="filterSettingsTitle">필터링 설정</h2></div>
+      <button class="settings-close" type="button" data-close-settings aria-label="필터링 설정 닫기" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    </div>
+    <section class="filter-settings-body" aria-labelledby="controlsTitle">
+      <p id="filterSettingsDescription" class="settings-description">불편한 장면을 가리는 방식을 골라 보세요.</p>
+      <h3 id="controlsTitle">어떻게 감상할까요?</h3>
+      <div class="filter-options" role="group" aria-label="필터 방식 선택">
+        <button type="button" data-filter="blur" aria-pressed="false" disabled><span class="filter-option-name">블러</span><span class="filter-option-description">화면을 흐리게 가려요</span></button>
+        <button type="button" data-filter="mute" aria-pressed="false" disabled><span class="filter-option-name">음소거</span><span class="filter-option-description">소리만 잠시 꺼요</span></button>
+        <button type="button" data-filter="both" aria-pressed="false" disabled><span class="filter-option-name">블러 + 음소거</span><span class="filter-option-description">화면과 소리를 함께 가려요</span></button>
+        <button type="button" data-filter="skip" aria-pressed="false" disabled><span class="filter-option-name">스킵</span><span class="filter-option-description">요약을 보고 장면을 건너뛰어요</span></button>
+      </div>
+      <p class="control-hint" id="filterHint" role="status">필터 구간을 불러오는 중이에요.</p>
+      <p class="settings-note">선택한 방식은 이 영상의 모든 필터 구간에 적용돼요. 선택한 버튼을 다시 누르면 필터를 끌 수 있어요.</p>
+    </section>
+    <div class="filter-settings-footer"><p>설정은 선택하는 즉시 적용돼요.</p><button type="button" data-close-settings>완료</button></div>
+  </dialog>
+  <script src="src/js/bootstrap.js?v=web-fix-20261130-2"></script><script type="module" src="src/js/player.js?v=filter-settings-20261207-1"></script>
+</body>
+</html>

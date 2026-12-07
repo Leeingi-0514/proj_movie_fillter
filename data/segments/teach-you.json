@@ -1,0 +1,13 @@
+{
+  "title": "Teach you a lesson",
+  "segments": [
+    {
+      "id": "true-001",
+      "start": 6.5,
+      "end": 11.0,
+      "type": "blur",
+      "reason": "화진이 공격당하는 장면 전체",
+      "summary": "화진이 상대와 대치하던 중 칼에 찔려 쓰러진다."
+    }
+  ]
+}

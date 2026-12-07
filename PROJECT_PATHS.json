@@ -1,0 +1,19 @@
+{
+  "project_root": "/Users/lee/Desktop/task/project_lab/MovieGuard-organized",
+  "workspace_copy": "/Users/lee/Documents/ChatGPT/movie_guard 2/MovieGuard-organized",
+  "reference_root": "/Users/lee/Desktop/task/project_lab/MovieGuard-auto-summary/MovieGuard",
+  "previous_root": "/Users/lee/Desktop/task/project_lab/MovieGuard",
+  "updated_date": "2026-12-01",
+  "entry": "index.html",
+  "server": "tools/server.py",
+  "segments": "data/segments",
+  "reviews_page": "review.html",
+  "review_logic": "src/js/review.js",
+  "review_storage": "browser localStorage: movieguard-reviews",
+  "catalog": "data/videos.json",
+  "start_command": "python3 tools/server.py",
+  "local_url": "http://127.0.0.1:8000/index.html?v=web-fix-20261130-2",
+  "application": "web",
+  "skip_summary": "src/js/skip-summary.js",
+  "asset_revision": "web-fix-20261130-2"
+}

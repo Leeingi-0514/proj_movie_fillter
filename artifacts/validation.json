@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-01",
+  "application": "web",
+  "asset_revision": "web-fix-20261130-2",
+  "automated": {
+    "node": 59,
+    "python": 24,
+    "failures": 0
+  },
+  "browser": {
+    "engine": "Chrome",
+    "neutral_test_video": true,
+    "cases_passed": 53,
+    "cases_failed": 0,
+    "report": "artifacts/web-regression-browser.json",
+    "theme_video_counts": {
+      "horror": 3,
+      "violence": 2,
+      "sexual": 2
+    },
+    "review_export": {
+      "pass": true,
+      "format": "JSON",
+      "review_count": 1,
+      "test_data_only": true
+    },
+    "fullscreen": {
+      "verified": false,
+      "reason": "The automated browser rejected the fullscreen request; normal browser use was not verified."
+    }
+  },
+  "actual_media": {
+    "metadata_passed": 7,
+    "rendered": false,
+    "played": false,
+    "report": "artifacts/media-regression-browser.json"
+  },
+  "limits": [
+    "Playback/filter interaction tests use a neutral video in an isolated copy. Actual media was checked for metadata loading only.",
+    "Reviews remain in browser localStorage; no server collection was added."
+  ]
+}

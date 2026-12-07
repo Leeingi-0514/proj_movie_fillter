@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MovieGuard 필터링 경험에 대한 후기를 기록하세요.">
+  <title>필터링 후기 — 무비가드</title><link rel="stylesheet" href="src/css/review.css?v=web-fix-20261130-2">
+</head>
+<body><main>
+  <nav class="review-nav" aria-label="페이지 이동"><a class="brand" href="index.html"><span aria-hidden="true">✓</span> 무비가드</a><a id="backLink" href="index.html">돌아가기</a></nav>
+  <header><p>MOVIEGUARD · VIEWER FEEDBACK</p><h1>필터링은 어떠셨나요?</h1><p class="intro"><strong id="movieTitle">선택한 영상</strong>의 필터링 경험을 기록해 주세요.</p></header>
+  <p class="storage-note">후기는 이 브라우저에만 저장됩니다. 운영자에게 자동으로 전송되지 않으며, 다른 기기와 공유되지 않습니다. 테스트 진행자에게 전달하려면 저장 후 JSON 파일로 내보내세요.</p>
+  <p id="loading" class="loading" role="status">영상 정보를 확인하고 있어요.</p>
+  <p class="page-message" id="pageMessage" role="alert" hidden></p>
+  <form id="reviewForm">
+    <fieldset class="question-card"><legend>현재 영상에 설정된 필터링 구간들이 적절했나요? <em>필수</em></legend><div class="choice-grid two"><label><input type="radio" name="segmentsAppropriate" value="O" required disabled><span>O · 적절했어요</span></label><label><input type="radio" name="segmentsAppropriate" value="X" disabled><span>X · 아쉬웠어요</span></label></div></fieldset>
+    <fieldset class="question-card"><legend>필터 방식과 강도가 적절했나요? <em>필수</em></legend><div class="choice-grid three"><label><input type="radio" name="filterStrength" value="약함" required disabled><span>약했어요</span></label><label><input type="radio" name="filterStrength" value="적절함" disabled><span>적절했어요</span></label><label><input type="radio" name="filterStrength" value="강함" disabled><span>강했어요</span></label></div></fieldset>
+    <fieldset class="question-card"><legend>필터 때문에 영상 내용을 이해하기 어려웠나요? <em>필수</em></legend><div class="choice-grid two"><label><input type="radio" name="hardToUnderstand" value="O" required disabled><span>O · 어려웠어요</span></label><label><input type="radio" name="hardToUnderstand" value="X" disabled><span>X · 괜찮았어요</span></label></div></fieldset>
+    <fieldset class="question-card"><legend>장면 요약이 내용을 이해하는 데 도움이 되었나요? <em>필수</em></legend><div class="choice-grid three"><label><input type="radio" name="summaryHelpful" value="O" required disabled><span>O · 도움이 됐어요</span></label><label><input type="radio" name="summaryHelpful" value="X" disabled><span>X · 도움이 안 됐어요</span></label><label><input type="radio" name="summaryHelpful" value="미사용" disabled><span>요약을 보지 않았어요</span></label></div></fieldset>
+    <label class="question-card text-question"><span class="question-title">추가로 불편했던 장면이 있었나요?</span><small>장면의 시간대와 이유를 함께 적어 주시면 좋아요.</small><textarea name="additionalScene" rows="4" maxlength="4000" disabled placeholder="예: 12분 30초쯤 갑자기 놀라는 장면에도 블러가 있으면 좋겠어요."></textarea></label>
+    <label class="question-card text-question"><span class="question-title">그 밖에 전하고 싶은 의견이 있나요?</span><small>개인정보를 제외하고 자유롭게 작성해 주세요. 각 의견은 4,000자까지 입력할 수 있습니다.</small><textarea name="otherFeedback" rows="4" maxlength="4000" disabled placeholder="자유롭게 의견을 남겨 주세요."></textarea></label>
+    <div class="form-actions"><p>제출하면 이 브라우저에 저장됩니다.</p><button type="submit" disabled>후기 저장하기</button></div>
+  </form>
+  <section class="success" id="success" hidden tabindex="-1"><span aria-hidden="true">✓</span><p>MOVIEGUARD · THANK YOU</p><h2>후기를 이 브라우저에 저장했어요.</h2><p>작성해 주셔서 감사합니다. 테스트 진행자에게 전달하려면 아래의 내보내기를 이용해 주세요.</p><div><a id="watchAgain" href="index.html">영상으로 돌아가기</a><button id="writeAgain" type="button">후기 다시 작성하기</button></div></section>
+  <section class="export-card" aria-labelledby="exportTitle"><h2 id="exportTitle">저장한 후기 내보내기</h2><p>이 브라우저에 저장된 모든 영상의 후기를 JSON 파일로 내려받습니다. 원본 후기는 브라우저에 그대로 남습니다.</p><button id="exportReviews" type="button">후기 JSON 내보내기</button><p id="exportStatus" role="status" aria-live="polite"></p></section>
+</main><script src="src/js/bootstrap.js?v=web-fix-20261130-2"></script><script type="module" src="src/js/review.js?v=web-fix-20261130-2"></script></body>
+</html>

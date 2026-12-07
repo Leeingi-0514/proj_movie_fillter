@@ -1,0 +1,13 @@
+{
+  "title": "Quiet Place",
+  "segments": [
+    {
+      "id": "Quiet-001",
+      "start": 10.5,
+      "end": 15.8,
+      "type": "blur",
+      "reason": "괴물의 습격과 에블린의 반격 장면 전체",
+      "summary": "쓰러졌던 괴물이 다시 달려들자 에블린이 공격에 맞서 반격한다."
+    }
+  ]
+}

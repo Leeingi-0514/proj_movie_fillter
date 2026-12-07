@@ -1,0 +1,21 @@
+{
+  "script.js": "src/js/home.js",
+  "style.css": "src/css/home.css",
+  "videos_script.js": "src/js/videos.js",
+  "player_script.js": "src/js/player.js",
+  "player_style.css": "src/css/player.css",
+  "filter-engine.js": "src/js/filter-engine.js",
+  "video-layout.js": "src/js/video-layout.js",
+  "catalog.js": "src/js/catalog.js",
+  "review_script.js": "src/js/review.js",
+  "review_style.css": "src/css/review.css",
+  "server.py": "tools/server.py",
+  "prepare_videos.py": "tools/prepare_videos.py",
+  "assets/videos.json": "data/videos.json",
+  "assets/segments/": "data/segments/",
+  "assets/sample-segments.json": "data/samples/sample-segments.json",
+  "assets/horror/": "assets/videos/horror/",
+  "assets/violence/": "assets/videos/violence/",
+  "assets/sexual/": "assets/videos/sexual/",
+  "shared/skip-summary.js": "src/js/skip-summary.js"
+}

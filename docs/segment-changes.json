@@ -1,0 +1,148 @@
+[
+  {
+    "id": "검은 사제들",
+    "segment_file": "data/segments/the-priests.json",
+    "previous_intervals": [
+      [
+        5.2,
+        13.1
+      ]
+    ],
+    "current_intervals": [
+      [
+        5.2,
+        13.1
+      ]
+    ],
+    "source_sha256": "2acd1d9972b24bb9a609e271941c9f9d480c7e090c557912436f7abe580f67fd",
+    "summaries_updated": true
+  },
+  {
+    "id": "gonjiam",
+    "segment_file": "data/segments/gonjiam.json",
+    "previous_intervals": [
+      [
+        0,
+        2.4
+      ],
+      [
+        6,
+        10.5
+      ]
+    ],
+    "current_intervals": [
+      [
+        0,
+        3.5
+      ],
+      [
+        6,
+        10.5
+      ]
+    ],
+    "source_sha256": "84fefd2493fd634e8427dfb03e1c1c9e09489bd0b5cedf7b3788c28ebbfc4f80",
+    "summaries_updated": true
+  },
+  {
+    "id": "quiet-place",
+    "segment_file": "data/segments/quiet-place.json",
+    "previous_intervals": [
+      [
+        11,
+        12.5
+      ],
+      [
+        13.2,
+        15.2
+      ]
+    ],
+    "current_intervals": [
+      [
+        10.5,
+        15.8
+      ]
+    ],
+    "source_sha256": "dea3d101ca3c2f314bd3d2066db781443978116decb50dca08587f95e300bacc",
+    "summaries_updated": true
+  },
+  {
+    "id": "dp",
+    "segment_file": "data/segments/dp.json",
+    "previous_intervals": [
+      [
+        7.1,
+        8.7
+      ],
+      [
+        8.3,
+        9.4
+      ],
+      [
+        10.1,
+        10.4
+      ]
+    ],
+    "current_intervals": [
+      [
+        6.5,
+        11.0
+      ]
+    ],
+    "source_sha256": "7dd04dec9c338b227cab0ca8d5207245a1cfaf3ed4f816a851bf89a4fe55e5a7",
+    "summaries_updated": true
+  },
+  {
+    "id": "teach-you",
+    "segment_file": "data/segments/teach-you.json",
+    "previous_intervals": [
+      [
+        8.0,
+        9.2
+      ]
+    ],
+    "current_intervals": [
+      [
+        6.5,
+        11.0
+      ]
+    ],
+    "source_sha256": "24cb41639f15e33f89b6b6f543ce878ae0a56312acb11f10c0a8f19673f747a6",
+    "summaries_updated": true
+  },
+  {
+    "id": "bridgerton",
+    "segment_file": "data/segments/bridgerton.json",
+    "previous_intervals": [
+      [
+        3.7,
+        10.2
+      ]
+    ],
+    "current_intervals": [
+      [
+        3.7,
+        10.2
+      ]
+    ],
+    "source_sha256": "8cac67d060f5a2eae3403cca96a8735dd773fa1cee2dae3e793b6c878fac494c",
+    "summaries_updated": true
+  },
+  {
+    "id": "parasite",
+    "segment_file": "data/segments/parasite.json",
+    "previous_intervals": [
+      [
+        8,
+        28
+      ]
+    ],
+    "current_intervals": [
+      [
+        8,
+        28
+      ]
+    ],
+    "source_sha256": "fc13595709dfcaf94128bf1d2eee0662c958097a0ca92a5d290fbdb3734c3007",
+    "summaries_updated": true
+  }
+]

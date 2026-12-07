@@ -1,0 +1,271 @@
+{
+  "pass": true,
+  "elapsedMs": 19103,
+  "cases": [
+    {
+      "name": "horror 테마 버튼이 해당 영상 목록으로 이동",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "horror 영상 목록 개수",
+      "pass": true,
+      "detail": "3"
+    },
+    {
+      "name": "horror 포스터가 모두 로딩됨",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "horror 영상 카드가 재생 화면으로 이동",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "violence 테마 버튼이 해당 영상 목록으로 이동",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "violence 영상 목록 개수",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "violence 포스터가 모두 로딩됨",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "violence 영상 카드가 재생 화면으로 이동",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sexual 테마 버튼이 해당 영상 목록으로 이동",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sexual 영상 목록 개수",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "sexual 포스터가 모두 로딩됨",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sexual 영상 카드가 재생 화면으로 이동",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "등록 영상 준비: 검은 사제들",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "등록 영상 준비: gonjiam",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "등록 영상 준비: quiet-place",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "등록 영상 준비: dp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "등록 영상 준비: teach-you",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "등록 영상 준비: bridgerton",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "등록 영상 준비: parasite",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "잘못된 테마는 오류 대신 선택 안내를 표시",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "테마 미선택 시 선택 안내를 표시",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "잘못된 영상은 안내하고 재생 버튼을 차단",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "잘못된 후기 영상 ID는 제출을 차단",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "영상 ID 없는 후기는 제출을 차단",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "블러와 장면 요약을 구간 안에서 표시",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "블러와 요약을 구간 종료 시 해제",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "음소거 구간에 들어오면 소리를 끔",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "사용자가 소리를 켜면 현재 구간에서 유지",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "다음 음소거 구간은 다시 적용",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "음소거 구간 종료 후 자동 해제",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "결합 필터는 블러와 음소거를 함께 적용",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "선택한 필터를 해제하면 원본 상태로 복원",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "사용자가 미리 켠 음소거는 필터 종료 후 유지",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "재생 막대 방향키 오른쪽은 정확히 5초 이동",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "재생 막대 방향키 왼쪽은 정확히 5초 이동",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "뒤로 이동은 영상 시작을 넘지 않음",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "앞으로 이동은 영상 끝을 넘지 않음",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "스킵은 검은 화면에 요약을 표시하고 영상을 정지",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3초가 되기 전까지 위치를 유지",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "소수점 종료 13.1초 스킵이 완료되고 정지 상태 유지",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "소수점 종료 15.8초 스킵이 완료됨",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "재생 중 진입한 스킵은 잠시 정지",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "원래 재생 중이었다면 스킵 뒤 재생을 재개",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "스킵 도중 방식 변경은 타이머를 취소하고 재생 복원",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "스킵 중 구간 밖으로 이동하면 요약 취소",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "스킵 중 필터 끄기는 요약 취소와 재생 복원",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "후기 화면에 영상 ID와 제목 전달",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "필수 응답 없는 후기 제출은 차단",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "후기가 선택한 영상과 응답을 브라우저에 저장",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "반복 제출이 같은 후기를 중복 저장하지 않음",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "후기 다시 작성은 입력을 초기화하고 저장 내역 유지",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "후기는 페이지 재방문 후에도 유지",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON 내보내기 버튼과 재생 복귀 링크 제공",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}
