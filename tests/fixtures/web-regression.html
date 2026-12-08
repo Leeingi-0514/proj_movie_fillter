@@ -1,9 +1,0 @@
-<!doctype html>
-<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MovieGuard web regression QA</title>
-<style>body{margin:20px;background:#14251a;color:#eef4ee;font:14px/1.6 system-ui}header{display:flex;align-items:center;gap:16px;flex-wrap:wrap}h1{font-size:20px;margin:0}button{padding:10px 14px;cursor:pointer}iframe{display:block;width:1100px;max-width:100%;height:800px;background:#07120f;border:1px solid #64836b;margin:14px 0}#result[data-pass=true]{color:#cfe974}#result[data-pass=false]{color:#ff9d9d}li[data-pass=false]{color:#ff9d9d}#report{white-space:pre-wrap;font:12px/1.5 monospace}</style>
-<header><h1>웹 전체 기능 회귀 검사</h1><button id="run" type="button">전체 웹 기능 검사</button><button id="auditMedia" type="button">실제 7개 영상 메타데이터 확인</button><strong id="result" role="status" data-pass="pending">준비됨</strong></header>
-<p>현재 소스의 실제 웹 화면을 검사합니다. 영상은 이 임시 미리보기에서만 일반 테스트 영상으로 대체됩니다. 기존 후기는 지우지 않으며, 테스트 표시가 붙은 후기 한 건을 추가합니다.</p>
-<iframe id="app" title="MovieGuard 테스트 화면" src="/index.html" allow="autoplay; fullscreen"></iframe>
-<ol id="results"></ol><pre id="report"></pre>
-<h2>실제 영상 메타데이터 확인</h2><p>실제 서버의 영상은 화면에 표시하거나 재생하지 않고 길이·크기만 확인합니다.</p><strong id="mediaStatus" role="status">미실행</strong><ol id="mediaResults"></ol><pre id="mediaReport"></pre>
-<script src="/qa/web-regression.js"></script></html>
